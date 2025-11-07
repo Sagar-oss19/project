@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project First</title>
+    <link rel="stylesheet" href="code.css">
+
+    <style>
+        h1 {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            height: 150px;
+            padding-top: 40px;
+            margin: 10px 10px;
+            border: 10px solid black;
+            border-radius: 10px;
+        }
+
+        .para {
+            padding-top: 10px;
+            font-size: 15px;
+            color: white;
+        }
+
+        nav {
+            background-color: rgb(245, 245, 245);
+            height: 50px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin: 5px 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        h2 {
+            font-weight: normal;
+            margin: 30px 20px;
+        }
+
+        p {
+            margin: 20px 20px;
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            height: 100px;
+            padding-top: 40px;
+            margin: 10px 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="heading">My Semantic Web Page</h1>
+        <p class="para">Using modern HTML5 structure</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="./information.html">Service</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="navigation">
+            <h2>Navigation</h2>
+            <p>This section provides quick links and important navigation options throughout the website.</p>
+            <ul>
+                <li><a href="#homepage">Home Page</a></li>
+                <li><a href="#ourteam">Our Team</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a team of web developers passionate about creating clean, accessible, and semantic web experiences.<br>
+            Our goal is to make the web simpler and more user-friendly for everyone.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 My Website | All rights reserved</p>
+    </footer>
+
+   
+<button class="btn">click me</button>
+<script>
+    const btn = document.querySelector(".btn");
+    btn.addEventListener("click", () => {
+        console.log(btn.innerHTML);
+    });
+</script>
+
+
+</body>
+</html>
